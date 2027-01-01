@@ -1,0 +1,17 @@
+/* Saira and Hanken Grotesk (Open Font License), cut from the variable originals to the exact widths and weights used here.
+   Fixed cuts draw the same in every engine; some WebKit builds ignore variable width and weight and show hairline headings. */
+@font-face { font-family: "Saira"; font-weight: 500; font-stretch: 100%; font-display: swap; src: url("/fonts/saira-100-500-v1.woff2") format("woff2"); }
+@font-face { font-family: "Saira"; font-weight: 500; font-stretch: 108%; font-display: swap; src: url("/fonts/saira-108-500-v1.woff2") format("woff2"); }
+@font-face { font-family: "Saira"; font-weight: 400; font-stretch: 114%; font-display: swap; src: url("/fonts/saira-114-400-v1.woff2") format("woff2"); }
+@font-face { font-family: "Saira"; font-weight: 500; font-stretch: 114%; font-display: swap; src: url("/fonts/saira-114-500-v1.woff2") format("woff2"); }
+@font-face { font-family: "Saira"; font-weight: 500; font-stretch: 120%; font-display: swap; src: url("/fonts/saira-120-500-v1.woff2") format("woff2"); }
+@font-face { font-family: "Hanken Grotesk"; font-weight: 400; font-display: swap; src: url("/fonts/hanken-400-v1.woff2") format("woff2"); }
+@font-face { font-family: "Hanken Grotesk"; font-weight: 500; font-display: swap; src: url("/fonts/hanken-500-v1.woff2") format("woff2"); }
+@font-face { font-family: "Hanken Grotesk"; font-weight: 600; font-display: swap; src: url("/fonts/hanken-600-v1.woff2") format("woff2"); }
+/* stand-ins sized to match, so text does not move when the real fonts arrive */
+@font-face { font-family: "Saira Fallback"; font-weight: 500; font-stretch: 100%; src: local("Arial"); size-adjust: 104.32%; ascent-override: 108.79%; descent-override: 42.08%; line-gap-override: 0%; }
+@font-face { font-family: "Saira Fallback"; font-weight: 500; font-stretch: 108%; src: local("Arial"); size-adjust: 108.94%; ascent-override: 104.19%; descent-override: 40.3%; line-gap-override: 0%; }
+@font-face { font-family: "Saira Fallback"; font-weight: 400; font-stretch: 114%; src: local("Arial"); size-adjust: 111.66%; ascent-override: 101.65%; descent-override: 39.31%; line-gap-override: 0%; }
+@font-face { font-family: "Saira Fallback"; font-weight: 500; font-stretch: 114%; src: local("Arial"); size-adjust: 112.44%; ascent-override: 100.94%; descent-override: 39.04%; line-gap-override: 0%; }
+@font-face { font-family: "Saira Fallback"; font-weight: 500; font-stretch: 120%; src: local("Arial"); size-adjust: 115.91%; ascent-override: 97.92%; descent-override: 37.87%; line-gap-override: 0%; }
+@font-face { font-family: "Hanken Fallback"; src: local("Arial"); size-adjust: 100.94%; ascent-override: 99.07%; descent-override: 30.02%; line-gap-override: 0%; }
